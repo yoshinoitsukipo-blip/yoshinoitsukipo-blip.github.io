@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://yoshinoitsukipo-blip.github.io/sitemap.xml
